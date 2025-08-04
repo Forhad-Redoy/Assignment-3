@@ -8,9 +8,8 @@ console.log(perPersonArea);
 var money = 10000;
 //write your code here
 
-if(money >= 45000){
-    console.log("Laptop");
-    
+if(money >= 25000){
+    console.log("Laptop");   
 }
 else if(money >= 10000){
     console.log("Cycle");
@@ -22,7 +21,6 @@ else{console.log("Chocolate");
 /** Problem -03 ( Medicine Planner ) */
 var lastDay = 11 ;
 //write your code here
-
 
 for (var i = 1; i <= lastDay; i++) {
   var medicineDay = (i - 1) % 3;
@@ -36,6 +34,15 @@ for (var i = 1; i <= lastDay; i++) {
 }
 
 /** Problem 04 - (Delete / Store) */
+var fileName= "pdfData.jpg";
+//write your code here
+
+if(fileName.startsWith("#") || fileName.endsWith(".pdf") || fileName.endsWith(".docx")){
+    console.log("Store"); 
+}
+else{
+    console.log("Delete"); 
+}
 
 /** Problem 05 - ( PH Email Generator )  */
 var student= { name: "jhankar" , roll: 1014 ,department: "cse" };
@@ -51,6 +58,7 @@ var startingSalary = 45000;
 //write your code here
 
 // the formula for compound interest in A = P(1+r)**n
+var increment = 0.05
+var presentSlary = startingSalary*(1+increment)**experience;
 
- var presentSlary = startingSalary*(1+0.05)**experience
- console.log(presentSlary.toFixed(2));
+console.log(presentSlary.toFixed(2));
